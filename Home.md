@@ -3,3 +3,5 @@ There is install information and general ramblings for three of the projects lis
 [DbDiff](https://github.com/mderosa/hdbc/wiki/DbDiff)
 
 [PortletReviewer](https://github.com/mderosa/hdbc/wiki/PortletReviewer)
+
+[DbMigration](https://github.com/mderosa/hdbc/wiki/DbMigration)
